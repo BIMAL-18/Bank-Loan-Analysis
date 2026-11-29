@@ -140,29 +140,6 @@ Both datasets are combined using the common Loan ID.
         │   Risk Insights      │
         └──────────────────────┘
 ```
-
-## 📁 Project Structure
-
-```text
-Bank-Loan-Analysis/
-│
-├── app.py                  # Flask backend application
-├── database.sql            # Database initialization script
-├── requirements.txt        # Python dependencies
-├── .env                    # Environment configuration
-├── .gitignore              # Git ignored files
-├── README.md               # Project documentation
-│
-├── finance_1.csv           # Loan details dataset
-├── finance_2.csv           # Repayment dataset
-│
-├── templates/              # HTML templates (if applicable)
-│
-└── static/                 # CSS, JavaScript and assets
-```
-
-*Note: Adjust the folder structure above to match your actual project.*
-
 ## 📂 Dataset Information
 
 The project uses two CSV files.
